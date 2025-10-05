@@ -12,5 +12,5 @@ return [
     "password"                      => "Password",
     "required_username"             => "The username field is required.",
     "username"                      => "Username",
-    "welcome"                       => "Welcome to {0}!",
+    "welcome"                       => "Welcome Back to SmartPOS",
 ];
